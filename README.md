@@ -1,3 +1,1 @@
-# SIO-2025-Git-CheatSheet
-
-non
+git clone : copier un depot git existant git commit : enregistre les modifications dansl historique du projet git push origin main : envoyer les commits vers le repository git pull ! recupère les dernières modifications pour le senregistrer sur le repository souhaité
